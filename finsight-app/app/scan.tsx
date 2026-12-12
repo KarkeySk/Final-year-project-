@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
   cornerTR: { position: 'absolute', top: 16, right: 16, width: 28, height: 28, borderTopWidth: 4, borderRightWidth: 4, borderColor: colors.dark.primary, borderTopRightRadius: 8 },
   cornerBL: { position: 'absolute', bottom: 16, left: 16, width: 28, height: 28, borderBottomWidth: 4, borderLeftWidth: 4, borderColor: colors.dark.primary, borderBottomLeftRadius: 8 },
   cornerBR: { position: 'absolute', bottom: 16, right: 16, width: 28, height: 28, borderBottomWidth: 4, borderRightWidth: 4, borderColor: colors.dark.primary, borderBottomRightRadius: 8 },
-  processingOverlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(16,20,18,0.72)', alignItems: 'center', justifyContent: 'center' },
+  processingOverlay: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(16,20,18,0.72)', alignItems: 'center', justifyContent: 'center' },
   processingText: { ...typography.titleMd, color: colors.dark.onSurface, marginTop: spacing.md },
   processingSub: { ...typography.labelSm, color: colors.dark.onSurfaceVariant, marginTop: 4 },
   hintPill: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: colors.dark.surfaceContainerHigh, paddingHorizontal: spacing.lg, paddingVertical: 10, borderRadius: radius.full, borderWidth: 1, borderColor: colors.dark.outlineVariant },
